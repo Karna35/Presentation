@@ -81,4 +81,4 @@ Open `employee-data.ipynb` and run all cells.
 - Cleaned employee dataset.
 - Five data visualizations.
 - HTML/PDF analysis report.
-- Summary of findings and recommendations.
+- Summary of findings and recommendations.git add README.md
